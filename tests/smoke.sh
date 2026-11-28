@@ -11,7 +11,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-VER="$(docker run --rm "$IMAGE" -v)"
+VER="$(docker run --rm "$IMAGE" -v 2>&1 || true)"
 echo "rsnapshot version: ${VER}"
 printf '%s' "$VER" | grep -qE 'rsnapshot [0-9]+\.[0-9]+'
 
