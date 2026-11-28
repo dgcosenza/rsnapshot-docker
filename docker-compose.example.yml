@@ -1,0 +1,28 @@
+services:
+  rsnapshot:
+    image: dgcosenza/rsnapshot:latest
+    container_name: rsnapshot
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:uid=1000,gid=1000
+    environment:
+      TZ: "Etc/UTC"
+      RSNAPSHOT_INTERVAL: "3600"
+      RSNAPSHOT_LEVEL: "alpha"
+      RETAIN_ALPHA: "6"
+      RETAIN_BETA: "7"
+      RETAIN_GAMMA: "4"
+    volumes:
+      - rsnapshot_config:/config
+      - rsnapshot_source:/source:ro
+      - rsnapshot_snapshots:/snapshots
+
+volumes:
+  rsnapshot_config:
+  rsnapshot_source:
+  rsnapshot_snapshots:
