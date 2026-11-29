@@ -112,16 +112,24 @@ jobs:
           INPUT_VERSION: ${{ inputs.upstream_version }}
         run: |
           set -euo pipefail
-          VER="${INPUT_VERSION:-${UPSTREAM_VERSION_DEFAULT}}"
+          VER="${INPUT_VERSION}"
+          if [ -z "$VER" ]; then
+            VER="$(curl -fsSL https://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.gz | gzip -dc | awk '/^Package: rsnapshot$/{p=1} p && /^Version:/{print $2; exit}' | sed 's/^[0-9]*://; s/[+-].*//' || true)"
+          fi
+          VER="${VER:-${UPSTREAM_VERSION_DEFAULT}}"
           BASE_DIGEST="$(curl -fsSL "https://hub.docker.com/v2/repositories/library/debian/tags/trixie-slim" | jq -r '.digest // empty')"
           DEBIAN_BASE="debian:trixie-slim"
           [ -n "$BASE_DIGEST" ] && DEBIAN_BASE="${DEBIAN_BASE}@${BASE_DIGEST}"
           BUILD_DATE="$(date -u +%Y%m%d)"
           BUILD_DATE_ISO="$(date -u +%Y-%m-%d)"
           CREATED="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          PREV_VER="$(jq -r '.upstream_version // empty' versions.json 2>/dev/null || true)"
           PREV_BASE="$(jq -r '.base_digest // empty' versions.json 2>/dev/null || true)"
           {
             echo "# Upstream Changes (${BUILD_DATE_ISO})"
+            if [ -n "$PREV_VER" ] && [ "$PREV_VER" != "$VER" ]; then
+              echo "- Upstream rsnapshot updated from ${PREV_VER} to ${VER}."
+            fi
             if [ -n "$BASE_DIGEST" ] && [ -n "$PREV_BASE" ] && [ "$BASE_DIGEST" != "$PREV_BASE" ]; then
               echo "- Refreshed debian:trixie-slim base image digest."
             fi
