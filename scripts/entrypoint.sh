@@ -28,7 +28,12 @@ fi
 
 SNAP_ROOT="/snapshots"
 if [ ! -w "${SNAP_ROOT}" ]; then
-  echo "WARN: ${SNAP_ROOT} is not writable by uid $(id -u):$(id -g); falling back to /tmp/snapshots." >&2
+  if awk -v d="${SNAP_ROOT}" '$2 == d {f=1} END {exit !f}' /proc/mounts 2>/dev/null && [ "${ALLOW_EPHEMERAL_FALLBACK:-false}" != "true" ]; then
+    echo "ERROR: Mounted volume ${SNAP_ROOT} is not writable by UID $(id -u):GID $(id -g)." >&2
+    echo "Fix: run 'chown -R $(id -u):$(id -g) <host_snapshots_dir>' or use Docker named volumes (or set ALLOW_EPHEMERAL_FALLBACK=true)." >&2
+    exit 1
+  fi
+  echo "WARN: ${SNAP_ROOT} is not writable by uid $(id -u):$(id -g); using ephemeral /tmp/snapshots." >&2
   SNAP_ROOT="/tmp/snapshots"
   mkdir -p "${SNAP_ROOT}"
 fi
