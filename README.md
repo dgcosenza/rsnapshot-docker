@@ -49,8 +49,8 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 48.1 MB, arm64: 169.9 MB` |
 | Last verified build (UTC) | `2026-11-29` |
-| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:18027a4d6e457567e99af020ee82593d7a82c157b1fe9a994bf70a98aa6f82c8` |
-| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:18027a4d6e457567e99af020ee82593d7a82c157b1fe9a994bf70a98aa6f82c8` |
+| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:84371d2bb4010ea395e26bb2379e534666de78e360777d3e28ad0c8e91e9dbf5` |
+| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:84371d2bb4010ea395e26bb2379e534666de78e360777d3e28ad0c8e91e9dbf5` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (19 upstream-unfixed) |
 <!-- versions:end -->
