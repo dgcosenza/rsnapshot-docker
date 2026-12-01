@@ -33,7 +33,7 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 
 - **Docker Hub:** [`dgcosenza/rsnapshot`](https://hub.docker.com/r/dgcosenza/rsnapshot)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/rsnapshot`](https://github.com/dgcosenza/rsnapshot-docker/pkgs/container/rsnapshot) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/rsnapshot`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/rsnapshot`](https://gitlab.com/dgcosenza/containers/container_registry/13089875) (identical signed digest)
 - **Source Repository:** [`dgcosenza/rsnapshot-docker`](https://github.com/dgcosenza/rsnapshot-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/rsnapshot`), **GHCR** (`ghcr.io/dgcosenza/rsnapshot`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/rsnapshot`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -158,6 +160,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/rsnapshot-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/rsnapshot:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/rsnapshot:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/rsnapshot:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/rsnapshot:latest --owner dgcosenza
 ```
