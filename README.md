@@ -50,9 +50,9 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 47.6 MB, arm64: 165.0 MB` |
 | Last verified build (UTC) | `2026-12-13` |
-| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:0ae301f2607b476fb2cf1f07c2c05bc3970429febc688792ea337fba3a0559a9` |
-| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:0ae301f2607b476fb2cf1f07c2c05bc3970429febc688792ea337fba3a0559a9` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:0ae301f2607b476fb2cf1f07c2c05bc3970429febc688792ea337fba3a0559a9` |
+| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:a4cbe029349bfba12cdb2489c166363070dc9d54d4287c764868098683979810` |
+| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:a4cbe029349bfba12cdb2489c166363070dc9d54d4287c764868098683979810` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:a4cbe029349bfba12cdb2489c166363070dc9d54d4287c764868098683979810` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (17 upstream-unfixed) |
 <!-- versions:end -->
