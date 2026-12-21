@@ -52,14 +52,11 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 47.6 MB, arm64: 164.9 MB` |
 | Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:b6ba6dfdae7c2687815210ac839122cb7293be1466a0bbef956071ac62724e51` |
-| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:b6ba6dfdae7c2687815210ac839122cb7293be1466a0bbef956071ac62724e51` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:b6ba6dfdae7c2687815210ac839122cb7293be1466a0bbef956071ac62724e51` |
+| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:76386f15a9c763c23b574082e07ed1fee10401baf55127ef17a87e650a4f05fb` |
+| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:76386f15a9c763c23b574082e07ed1fee10401baf55127ef17a87e650a4f05fb` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:76386f15a9c763c23b574082e07ed1fee10401baf55127ef17a87e650a4f05fb` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Refreshed debian:trixie-slim base image digest.
 <!-- versions:end -->
 
 ## Supported Tags
