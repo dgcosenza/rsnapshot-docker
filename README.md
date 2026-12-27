@@ -51,10 +51,10 @@ A hardened, rootless, read-only-rootfs **rsnapshot** incremental filesystem snap
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 47.6 MB, arm64: 164.9 MB` |
-| Last verified build (UTC) | `2026-12-26` |
-| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:edc8eaa53c6f7d9bab473486db91bcb44499147b0d577215ad28de1dd9f46270` |
-| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:edc8eaa53c6f7d9bab473486db91bcb44499147b0d577215ad28de1dd9f46270` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:edc8eaa53c6f7d9bab473486db91bcb44499147b0d577215ad28de1dd9f46270` |
+| Last verified build (UTC) | `2026-12-27` |
+| Published multi-arch digest | `dgcosenza/rsnapshot@sha256:5edfa2dd9ff6e2e06f2f98eac61455e29d72a5756c49607229a43d20132a90c2` |
+| GHCR mirror | `ghcr.io/dgcosenza/rsnapshot@sha256:5edfa2dd9ff6e2e06f2f98eac61455e29d72a5756c49607229a43d20132a90c2` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/rsnapshot@sha256:5edfa2dd9ff6e2e06f2f98eac61455e29d72a5756c49607229a43d20132a90c2` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (25 upstream-unfixed) |
 <!-- versions:end -->
