@@ -1,1 +1,1 @@
-Hardened rootless rsnapshot backup container on Debian 13 (multi-arch, signed, 0 fixable CVEs).
+rsnapshot automated incremental rsync hard-link backup utility. Rootless Debian 13, 0 fixable CVEs.
